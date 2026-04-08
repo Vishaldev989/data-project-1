@@ -1,6 +1,6 @@
 # Inventory Data Analysis Project
 
-This project performs exploratory data analysis (EDA) on inventory records using Python, Pandas, and SQLite.
+This project performs exploratory data analysis (EDA) on inventory records using Python, Pandas, SQLite,Matplotlib and Seaborn.
 
 ## 📂 Database Download
 The database file `inventory.db` is too large for GitHub. You can download it from my Google Drive link below:
